@@ -1,0 +1,30 @@
+[
+	{
+		"id" : 1,
+		"inscription_id" : 1,
+		"date_examen" : "2025-12-24",
+		"score" : 15.00,
+		"commentaire" : null
+	},
+	{
+		"id" : 2,
+		"inscription_id" : 2,
+		"date_examen" : "2025-12-24",
+		"score" : 12.00,
+		"commentaire" : null
+	},
+	{
+		"id" : 3,
+		"inscription_id" : 3,
+		"date_examen" : "2025-12-24",
+		"score" : 18.00,
+		"commentaire" : null
+	},
+	{
+		"id" : 4,
+		"inscription_id" : 4,
+		"date_examen" : "2025-12-24",
+		"score" : 10.00,
+		"commentaire" : null
+	}
+]
